@@ -2208,8 +2208,8 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 6.35 -10.16 90)
+				(pin output line
+					(at 10.16 2.54 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -2298,8 +2298,8 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 6.35 -10.16 90)
+				(pin input line
+					(at -7.62 2.54 0)
 					(length 2.54)
 					(name ""
 						(effects
@@ -3439,6 +3439,16 @@
 			)
 		)
 		(uuid "b4090368-500d-4882-8d68-24078ec8b221")
+	)
+	(text "ensure correct symbol and footprint\ndrg vs dsg"
+		(exclude_from_sim no)
+		(at 125.73 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d744bb8b-a2fc-4149-88ac-fde30875c0de")
 	)
 	(text "NEEDS TO BE 1/2S.\nCANNOT BE HIGHER.\nCONTINUITY CURRENT WILL RISE"
 		(exclude_from_sim no)
@@ -8014,6 +8024,7 @@
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 121.92 67.31 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8023,7 +8034,7 @@
 		(dnp no)
 		(uuid "67f65979-6321-47d7-b832-d70c07025162")
 		(property "Reference" "SW3"
-			(at 123.19 59.69 0)
+			(at 120.65 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8033,7 +8044,7 @@
 			)
 		)
 		(property "Value" "HARD_RESET"
-			(at 123.19 62.23 0)
+			(at 120.65 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11413,7 +11424,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPS7A12133PQWDSGRQ1:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+		(property "Footprint" "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
 			(at 124.46 46.99 0)
 			(hide yes)
 			(show_name no)
