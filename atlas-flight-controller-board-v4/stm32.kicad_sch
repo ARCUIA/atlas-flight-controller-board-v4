@@ -17021,7 +17021,6 @@
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 46.99 175.26 0)
-		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
